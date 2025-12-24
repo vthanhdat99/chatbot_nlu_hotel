@@ -1,0 +1,370 @@
+{
+  "hotel_info": {
+    "ADDRESS": "123 Đường Trần Phú, Nha Trang, Khánh Hòa",
+    "HOTLINE": "0258 352 8888",
+    "EMAIL": "reservation@seasidehotel.com",
+    "WEBSITE": "www.seasidehotel.com",
+    "DESC": "Khu nghỉ dưỡng 5 sao sát biển với hệ thống Villa và Bungalow cao cấp.",
+    "LOCATION_DESC": "nằm ngay trên trục đường biển chính, cách sân bay Cam Ranh 30 phút"
+  },
+
+  "rooms": {
+    "Standard": {
+      "PRICE": "1.200.000 VNĐ",
+      "PRICE_COMPARE": "1.200.000 VNĐ - mức giá tiết kiệm nhất",
+      "SIZE": "28m2",
+      "SIZE_COMPARE": "28m2 - không gian vừa vặn",
+      "CAPACITY": "2 người",
+      "GENERAL": "phòng tiêu chuẩn, hướng phố",
+      "GENERAL_COMPARE": "thiết kế tối giản, tập trung vào công năng nghỉ ngơi",
+      "LOCATION": "tầng 2 - 5",
+      "INCLUDED": "nước suối, trà, cafe",
+      "QUALITY": "sạch sẽ, thoáng mát",
+      "AVAILABILITY_RESULT": "đang còn trống nhiều phòng",
+      "features": {
+        "ac": {"AVAILABILITY": "có sẵn", "QUALITY": "hai chiều"},
+        "wifi": {"AVAILABILITY": "miễn phí tốc độ cao"},
+        "shower": {"AVAILABILITY": "có sẵn", "QUALITY": "nước nóng lạnh 24/7"},
+        "tv": {"AVAILABILITY": "TV LCD 32 inch"},
+        "double_bed": {"SIZE": "1.6m x 2m", "QUALITY": "nệm bông ép"}
+      }
+    },
+    "Superior": {
+      "PRICE": "1.800.000 VNĐ",
+      "PRICE_COMPARE": "1.800.000 VNĐ - không gian thoáng hơn Standard",
+      "SIZE": "35m2",
+      "SIZE_COMPARE": "35m2 - rộng rãi hơn tiêu chuẩn",
+      "CAPACITY": "2 người",
+      "GENERAL": "phòng cao cấp, có cửa sổ lớn",
+      "GENERAL_COMPARE": "nâng cấp hơn với view đẹp",
+      "LOCATION": "tầng 6-8",
+      "INCLUDED": "ăn sáng",
+      "QUALITY": "nội thất hiện đại",
+      "AVAILABILITY_RESULT": "còn 5 phòng",
+      "features": {
+        "city_view": {"GENERAL": "view thành phố nhộn nhịp"},
+        "desk": {"AVAILABILITY": "bàn làm việc rộng rãi"},
+        "minibar": {"AVAILABILITY": "đầy đủ đồ uống (có phí)"}
+      }
+    },
+    "Deluxe": {
+      "PRICE": "2.500.000 VNĐ",
+      "PRICE_COMPARE": "2.500.000 VNĐ - đáng tiền nhất với ban công",
+      "SIZE": "40m2",
+      "SIZE_COMPARE": "40m2 - rất rộng rãi",
+      "CAPACITY": "2 người + 1 trẻ em",
+      "GENERAL": "sang trọng, có ban công",
+      "GENERAL_COMPARE": "nâng cấp hơn với ban công và bồn tắm thư giãn",
+      "LOCATION": "tầng 9 - 15, view biển một phần",
+      "INCLUDED": "buffet sáng, minibar miễn phí",
+      "QUALITY": "nội thất gỗ tự nhiên cao cấp",
+      "AVAILABILITY_RESULT": "chỉ còn 3 phòng cuối cùng",
+      "features": {
+        "balcony": {"AVAILABILITY": "có sẵn", "GENERAL": "ban công hướng biển", "SIZE": "5m2"},
+        "bathtub": {"AVAILABILITY": "có sẵn", "QUALITY": "bồn tắm nằm sứ cao cấp"},
+        "safe": {"AVAILABILITY": "két sắt điện tử an toàn"}
+      }
+    },
+    "Family": {
+      "PRICE": "3.500.000 VNĐ",
+      "PRICE_COMPARE": "3.500.000 VNĐ - lựa chọn kinh tế cho gia đình",
+      "SIZE": "55m2",
+      "SIZE_COMPARE": "55m2 - phù hợp cho 4 người",
+      "CAPACITY": "4 người (2 lớn 2 nhỏ)",
+      "GENERAL": "phòng gia đình rộng rãi, 2 giường lớn",
+      "GENERAL_COMPARE": "thiết kế tối ưu cho gia đình",
+      "LOCATION": "tầng thấp an toàn cho trẻ em",
+      "INCLUDED": "ăn sáng, vé khu vui chơi trẻ em",
+      "QUALITY": "tiện nghi, ấm cúng",
+      "AVAILABILITY_RESULT": "còn trống",
+      "features": {
+        "connecting_door": {"AVAILABILITY": "có cửa thông nhau"},
+        "kitchen": {"AVAILABILITY": "khu vực bếp nhỏ hâm nóng đồ ăn"}
+      }
+    },
+    "Executive": {
+      "PRICE": "4.200.000 VNĐ",
+      "PRICE_COMPARE": "4.200.000 VNĐ - dành cho khách thương gia",
+      "SIZE": "50m2",
+      "SIZE_COMPARE": "50m2 - không gian làm việc thoải mái",
+      "CAPACITY": "2 người",
+      "GENERAL": "Hạng thương gia, yên tĩnh",
+      "GENERAL_COMPARE": "thiết kế hiện đại dành cho doanh nhân",
+      "LOCATION": "Tầng Executive riêng biệt",
+      "INCLUDED": "quyền vào Lounge, trà chiều",
+      "QUALITY": "sang trọng, cách âm tốt",
+      "AVAILABILITY_RESULT": "có sẵn",
+      "features": {
+        "desk": {"QUALITY": "bàn làm việc lớn, ghế da Ergonomic"},
+        "coffee_maker": {"AVAILABILITY": "máy pha cà phê viên nén"}
+      }
+    },
+    "Suite": {
+      "PRICE": "5.000.000 VNĐ",
+      "PRICE_COMPARE": "5.000.000 VNĐ - đẳng cấp nhất",
+      "SIZE": "70m2",
+      "SIZE_COMPARE": "70m2 - cực kỳ rộng rãi như căn hộ",
+      "CAPACITY": "2 người lớn",
+      "GENERAL": "phòng hạng sang view trực diện biển",
+      "GENERAL_COMPARE": "đẳng cấp sang trọng với view Panorama",
+      "LOCATION": "tầng cao nhất (Penthouse)",
+      "INCLUDED": "mọi dịch vụ VIP, đưa đón sân bay",
+      "QUALITY": "tiêu chuẩn 5 sao quốc tế",
+      "AVAILABILITY_RESULT": "vui lòng liên hệ để check",
+      "features": {
+        "king_bed": {"SIZE": "2.2m x 2m", "QUALITY": "nệm lông vũ nhập khẩu", "GENERAL": "giường King cực lớn"},
+        "sea_view": {"GENERAL": "tầm nhìn bao quát vịnh biển", "QUALITY": "view đẹp nhất khách sạn"},
+        "massage_chair": {"AVAILABILITY": "ghế massage riêng trong phòng"}
+      }
+    },
+    "Bungalow": {
+      "PRICE": "6.000.000 VNĐ",
+      "PRICE_COMPARE": "6.000.000 VNĐ - trải nghiệm thiên nhiên",
+      "SIZE": "80m2",
+      "SIZE_COMPARE": "80m2 - không gian riêng tư giữa thiên nhiên",
+      "CAPACITY": "2 người",
+      "GENERAL": "Nhà gỗ riêng biệt trong vườn",
+      "GENERAL_COMPARE": "trải nghiệm nghỉ dưỡng gần gũi thiên nhiên",
+      "LOCATION": "Khu vườn nhiệt đới sát biển",
+      "INCLUDED": "BBQ ngoài trời, dịch vụ phòng 24/7",
+      "QUALITY": "gỗ tự nhiên, mái lá",
+      "AVAILABILITY_RESULT": "hết phòng cuối tuần",
+      "features": {
+        "patio": {"GENERAL": "hiên nhà rộng rãi", "AVAILABILITY": "có sẵn"},
+        "garden_view": {"GENERAL": "view vườn xanh mát"}
+      }
+    },
+    "Villa": {
+      "PRICE": "8.000.000 VNĐ",
+      "PRICE_COMPARE": "8.000.000 VNĐ - riêng tư tuyệt đối",
+      "SIZE": "150m2",
+      "SIZE_COMPARE": "150m2 - không gian biệt lập",
+      "CAPACITY": "6 người",
+      "GENERAL": "biệt thự nguyên căn có hồ bơi riêng",
+      "GENERAL_COMPARE": "trải nghiệm nghỉ dưỡng biệt lập",
+      "LOCATION": "sát biển",
+      "INCLUDED": "BBQ sân vườn, quản gia riêng",
+      "QUALITY": "thượng lưu",
+      "AVAILABILITY_RESULT": "đã kín lịch tuần này",
+      "features": {
+        "private_pool": {"SIZE": "30m2", "GENERAL": "hồ bơi riêng trong khuôn viên"},
+        "kitchen": {"AVAILABILITY": "bếp đầy đủ tiện nghi nấu nướng"}
+      }
+    },
+    "Presidential": {
+      "PRICE": "20.000.000 VNĐ",
+      "PRICE_COMPARE": "20.000.000 VNĐ - đỉnh cao xa xỉ",
+      "SIZE": "300m2",
+      "SIZE_COMPARE": "300m2 - căn hộ siêu rộng đẳng cấp",
+      "CAPACITY": "4 người",
+      "GENERAL": "Phòng Tổng Thống độc bản",
+      "GENERAL_COMPARE": "đỉnh cao xa xỉ với mọi tiện nghi",
+      "LOCATION": "Tầng thượng view 360 độ",
+      "INCLUDED": "Phục vụ 24/7, đầu bếp riêng",
+      "QUALITY": "dát vàng, nội thất Ý",
+      "AVAILABILITY_RESULT": "cần đặt trước 1 tháng",
+      "features": {
+        "piano": {"AVAILABILITY": "đàn Grand Piano trong phòng khách"},
+        "sauna": {"AVAILABILITY": "phòng xông hơi riêng"}
+      }
+    }
+  },
+
+  "amenities": {
+    "restaurant": {
+      "AVAILABILITY": "mở cửa phục vụ 3 bữa",
+      "TIME": "06:00 - 22:00",
+      "LOCATION": "Tầng 2",
+      "PRICE": "Buffet sáng 300k/người",
+      "GENERAL": "Nhà hàng Á-Âu sức chứa 200 khách, view biển",
+      "QUALITY": "đầu bếp 5 sao"
+    },
+    "bar": {
+      "AVAILABILITY": "đang mở cửa",
+      "TIME": "16:00 - 00:00",
+      "LOCATION": "Tầng thượng (Rooftop)",
+      "GENERAL": "Sky Bar ngắm hoàng hôn",
+      "PRICE": "đồ uống từ 150k",
+      "equipments": {
+        "piano": {"STATUS": "biểu diễn nhạc sống 20h-22h"}
+      }
+    },
+    "coffee_shop": {
+      "AVAILABILITY": "mở cửa",
+      "TIME": "07:00 - 22:00",
+      "LOCATION": "Sảnh chính (Lobby)",
+      "PRICE": "từ 50k",
+      "GENERAL": "Cafe không gian mở"
+    },
+    "entertainment": {
+      "AVAILABILITY": "mở cửa",
+      "TIME": "10:00 - 22:00",
+      "LOCATION": "Tầng 3",
+      "PRICE": "tính phí theo giờ",
+      "GENERAL": "Khu vui chơi giải trí tổng hợp",
+      "equipments": {
+        "billiard_table": {"STATUS": "còn 2 bàn trống", "PRICE": "100k/giờ"},
+        "karaoke": {"STATUS": "phòng VIP cách âm", "PRICE": "300k/giờ"},
+        "foosball_table": {"STATUS": "có sẵn", "PRICE": "miễn phí"}
+      }
+    },
+    "meeting_room": {
+      "AVAILABILITY": "cần đặt trước",
+      "TIME": "08:00 - 17:00",
+      "LOCATION": "Tầng 3",
+      "PRICE": "liên hệ báo giá",
+      "GENERAL": "Phòng họp sức chứa 50-200 khách",
+      "equipments": {
+        "projector": {"STATUS": "có sẵn", "QUALITY": "4K"},
+        "microphone": {"STATUS": "âm thanh vòm"},
+        "whiteboard": {"STATUS": "có sẵn"},
+        "flipchart": {"STATUS": "có sẵn giấy bút"},
+        "laser_pointer": {"STATUS": "có sẵn"}
+      }
+    },
+    "gym": {
+      "AVAILABILITY": "mở cửa 24/7",
+      "TIME": "24/7",
+      "LOCATION": "Tầng 4",
+      "PRICE": "miễn phí",
+      "GENERAL": "Phòng tập Gym hiện đại",
+      "equipments": {
+        "treadmill": {"STATUS": "có 5 máy", "QUALITY": "hiện đại"},
+        "stationary_bike": {"STATUS": "còn 3 xe", "QUALITY": "đời mới"},
+        "elliptical": {"STATUS": "còn 2 máy"},
+        "dumbbell": {"STATUS": "đủ các mức tạ"},
+        "yoga_mat": {"STATUS": "có sẵn"}
+      }
+    },
+    "pool": {
+      "AVAILABILITY": "đang hoạt động",
+      "TIME": "06:00 - 20:00",
+      "LOCATION": "Ngoài trời",
+      "PRICE": "miễn phí",
+      "GENERAL": "Hồ bơi vô cực sát biển",
+      "equipments": {
+        "sun_lounger": {"STATUS": "còn ghế trống", "PRICE": "miễn phí khăn"},
+        "cabana": {"STATUS": "cần đặt trước", "PRICE": "có phí phục vụ"},
+        "pool_towel": {"STATUS": "tự phục vụ tại quầy"}
+      }
+    },
+    "spa": {
+      "AVAILABILITY": "cần đặt trước",
+      "TIME": "09:00 - 21:00",
+      "LOCATION": "Khu vườn phía sau",
+      "PRICE": "từ 500k/liệu trình",
+      "GENERAL": "Spa thảo dược",
+      "equipments": {
+        "massage_bed": {"STATUS": "sạch sẽ, êm ái"},
+        "jacuzzi": {"STATUS": "nước nóng 40 độ"},
+        "sauna_room": {"STATUS": "xông hơi khô"},
+        "steam_room": {"STATUS": "xông hơi ướt"}
+      }
+    },
+    "kids_club": {
+      "AVAILABILITY": "mở cửa hàng ngày",
+      "TIME": "08:00 - 20:00",
+      "LOCATION": "Tầng 1",
+      "PRICE": "miễn phí",
+      "GENERAL": "Khu vui chơi trẻ em an toàn"
+    },
+    "airport_shuttle": {
+      "AVAILABILITY": "cần đặt trước 24h",
+      "TIME": "theo lịch bay",
+      "PRICE": "300k/lượt",
+      "GENERAL": "Xe đưa đón sân bay 4-16 chỗ"
+    },
+    "atm": {
+      "AVAILABILITY": "hoạt động 24/7",
+      "LOCATION": "Sảnh trước",
+      "GENERAL": "ATM Vietcombank và Techcombank"
+    },
+    "tour": {
+      "AVAILABILITY": "liên hệ quầy Tour",
+      "TIME": "07:00 - 20:00",
+      "LOCATION": "Sảnh chính",
+      "GENERAL": "Tour đảo, tour lặn biển, city tour"
+    },
+    "car_rental": {
+      "AVAILABILITY": "có sẵn xe máy và ô tô",
+      "PRICE": "xe máy 150k/ngày, ô tô từ 800k/ngày",
+      "GENERAL": "Dịch vụ thuê xe tự lái"
+    }
+  },
+
+  "policies": {
+    "check_in": {
+      "TIME": "14:00",
+      "CONTENT": "Quý khách vui lòng mang theo giấy tờ tùy thân. Nhận phòng sớm tùy tình trạng phòng trống.",
+      "STATUS": "áp dụng nghiêm ngặt"
+    },
+    "check_out": {
+      "TIME": "12:00",
+      "CONTENT": "Trả phòng muộn sau 12:00 đến 18:00 tính 50% giá phòng. Sau 18:00 tính 100%.",
+      "STATUS": "vui lòng liên hệ lễ tân"
+    },
+    "change_date": {
+      "TIME": "trước 72 giờ",
+      "CONTENT": "Được phép đổi ngày 1 lần miễn phí nếu báo trước 72h và còn phòng trống.",
+      "STATUS": "có thể phụ thu chênh lệch giá"
+    },
+    "cancellation": {
+      "TIME": "trước 48 giờ",
+      "CONTENT": "Hủy trước 48h miễn phí. Hủy trong vòng 48h hoặc không đến phạt 100% đêm đầu.",
+      "STATUS": "không hoàn tiền về khuyến mãi"
+    },
+    "children": {
+      "TIME": "dưới 6 tuổi",
+      "CONTENT": "Miễn phí ngủ chung giường với bố mẹ (tối đa 1 trẻ). Trẻ 6-11 tuổi phụ thu ăn sáng.",
+      "STATUS": "có sẵn nôi em bé"
+    },
+    "smoking": {
+      "TIME": "24/7",
+      "CONTENT": "Nghiêm cấm hút thuốc trong phòng. Có khu vực hút thuốc riêng tại ban công sảnh.",
+      "STATUS": "phạt 2.000.000 VNĐ nếu vi phạm"
+    },
+    "payment": {
+      "CONTENT": "Chấp nhận tiền mặt, thẻ Visa/Mastercard và chuyển khoản.",
+      "STATUS": "thanh toán khi check-in"
+    },
+    "deposit": {
+      "CONTENT": "Khách sạn yêu cầu đặt cọc 500.000 VNĐ hoặc giấy tờ tùy thân khi nhận phòng.",
+      "STATUS": "hoàn trả khi check-out"
+    },
+    "pet": {
+      "CONTENT": "Rất tiếc khách sạn không cho phép mang thú cưng.",
+      "STATUS": "không áp dụng"
+    }
+  },
+
+  "room_features_general": {
+    "ac": {"GENERAL": "hệ thống điều hòa trung tâm 2 chiều", "AVAILABILITY": "có sẵn"},
+    "wifi": {"GENERAL": "phủ sóng toàn bộ khách sạn miễn phí", "AVAILABILITY": "miễn phí"},
+    "sea_view": {"PRICE": "phụ thu 300k/đêm", "GENERAL": "tầm nhìn đẹp ra biển", "QUALITY": "view đẹp nhất"},
+    "city_view": {"PRICE": "giá tiêu chuẩn", "GENERAL": "nhìn ra thành phố lung linh"},
+    "mountain_view": {"PRICE": "giá tiêu chuẩn", "GENERAL": "hướng núi yên tĩnh"},
+    "garden_view": {"PRICE": "giá tiêu chuẩn", "GENERAL": "hướng vườn xanh mát"},
+    "pool_view": {"PRICE": "phụ thu 100k", "GENERAL": "nhìn ra hồ bơi trung tâm"},
+    
+    "tv": {"GENERAL": "truyền hình cáp quốc tế", "AVAILABILITY": "có sẵn"},
+    "flat_tv": {"GENERAL": "TV màn hình phẳng sắc nét", "AVAILABILITY": "có sẵn"},
+    "phone": {"GENERAL": "điện thoại bàn gọi lễ tân", "AVAILABILITY": "có sẵn"},
+    "safe": {"GENERAL": "két sắt điện tử an toàn", "AVAILABILITY": "trong tủ quần áo"},
+    "minibar": {"GENERAL": "tủ mát với đồ uống đa dạng", "AVAILABILITY": "có phí sử dụng"},
+    "fridge": {"GENERAL": "tủ lạnh mini giữ nhiệt", "AVAILABILITY": "có sẵn"},
+    
+    "hair_dryer": {"GENERAL": "máy sấy tóc công suất lớn", "AVAILABILITY": "trong phòng tắm"},
+    "toiletries": {"GENERAL": "bộ vệ sinh cá nhân cao cấp", "AVAILABILITY": "được thay mới hàng ngày"},
+    "bathrobe": {"GENERAL": "áo choàng tắm cotton", "AVAILABILITY": "có sẵn"},
+    "slippers": {"GENERAL": "dép đi trong phòng", "AVAILABILITY": "có sẵn"},
+    
+    "kettle": {"GENERAL": "ấm đun nước siêu tốc", "AVAILABILITY": "có sẵn"},
+    "coffee_maker": {"GENERAL": "máy pha cafe và trà miễn phí", "AVAILABILITY": "có sẵn"},
+    "desk": {"GENERAL": "bàn làm việc có đèn đọc sách", "AVAILABILITY": "có sẵn"},
+    "wardrobe": {"GENERAL": "tủ quần áo rộng rãi với móc treo", "AVAILABILITY": "có sẵn"},
+    "iron": {"GENERAL": "bàn ủi và cầu là", "AVAILABILITY": "liên hệ lễ tân mượn"},
+    
+    "sofa": {"GENERAL": "sofa êm ái khu vực tiếp khách", "AVAILABILITY": "hạng Deluxe trở lên"},
+    "makeup_table": {"GENERAL": "bàn trang điểm có gương lớn", "AVAILABILITY": "có sẵn"}
+  }
+}

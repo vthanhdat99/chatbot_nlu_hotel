@@ -1,0 +1,136 @@
+{
+  "domain2id": {
+    "book_room": 0,
+    "ask_room": 1,
+    "ask_amenity": 2,
+    "ask_policy": 3,
+    "ask_comparison": 4,
+    "chitchat": 5,
+    "ask_hotel": 6
+  },
+  "id2domain": {
+    "0": "book_room",
+    "1": "ask_room",
+    "2": "ask_amenity",
+    "3": "ask_policy",
+    "4": "ask_comparison",
+    "5": "chitchat",
+    "6": "ask_hotel"
+  },
+  "aspect2id": {
+    "none": 0,
+    "quality": 1,
+    "price": 2,
+    "general": 3,
+    "location": 4,
+    "contact": 5,
+    "size": 6,
+    "time": 7,
+    "availability": 8
+  },
+  "id2aspect": {
+    "0": "none",
+    "1": "quality",
+    "2": "price",
+    "3": "general",
+    "4": "location",
+    "5": "contact",
+    "6": "size",
+    "7": "time",
+    "8": "availability"
+  },
+  "tag2id": {
+    "O": 0,
+    "B-num_room": 1,
+    "B-amenity_equipment": 2,
+    "B-policy_type": 3,
+    "B-checkin_date": 4,
+    "B-num_people": 5,
+    "B-class_room": 6,
+    "B-room_features": 7,
+    "B-checkout_date": 8,
+    "B-amenity_type": 9,
+    "B-nights": 10,
+    "I-num_room": 11,
+    "I-amenity_equipment": 12,
+    "I-policy_type": 13,
+    "I-checkin_date": 14,
+    "I-num_people": 15,
+    "I-class_room": 16,
+    "I-room_features": 17,
+    "I-checkout_date": 18,
+    "I-amenity_type": 19,
+    "I-nights": 20
+  },
+  "id2tag": {
+    "0": "O",
+    "1": "B-num_room",
+    "2": "B-amenity_equipment",
+    "3": "B-policy_type",
+    "4": "B-checkin_date",
+    "5": "B-num_people",
+    "6": "B-class_room",
+    "7": "B-room_features",
+    "8": "B-checkout_date",
+    "9": "B-amenity_type",
+    "10": "B-nights",
+    "11": "I-num_room",
+    "12": "I-amenity_equipment",
+    "13": "I-policy_type",
+    "14": "I-checkin_date",
+    "15": "I-num_people",
+    "16": "I-class_room",
+    "17": "I-room_features",
+    "18": "I-checkout_date",
+    "19": "I-amenity_type",
+    "20": "I-nights"
+  },
+  "aspect_map": {
+    "book_room": [
+      "none"
+    ],
+    "ask_room": [
+      "price",
+      "availability",
+      "quality",
+      "size",
+      "general",
+      "location"
+    ],
+    "ask_amenity": [
+      "availability",
+      "location",
+      "time",
+      "quality",
+      "price",
+      "general"
+    ],
+    "ask_policy": [
+      "time",
+      "availability",
+      "general"
+    ],
+    "ask_comparison": [
+      "price",
+      "size",
+      "general",
+      "quality"
+    ],
+    "chitchat": [
+      "none"
+    ],
+    "ask_hotel": [
+      "location",
+      "contact"
+    ]
+  },
+  "test_metrics": {
+    "domain_acc": 0.9417989417989417,
+    "aspect_acc": 0.8650793650793651,
+    "ner_f1": 0.9008085147802022,
+    "combined": 0.8870429826316576,
+    "loss": 0.8057783221205076
+  },
+  "best_epoch": 27,
+  "best_score": 0.8930715601387887
+}

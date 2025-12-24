@@ -1,0 +1,377 @@
+{"text": "khách_sạn có ở gần ga tàu không ?", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "location"}}
+{"text": "tôi muốn thuê phòng", "slots": {}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "phòng họp giá nửa ngày mấy ?", "slots": {"amenity_type": "phòng họp", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "price"}}
+{"text": "phòng nào có view_hoàng_hôn_đẹp hơn , hướng tây hay hướng nam ?", "slots": {"class_room": ["hướng tây", "hướng nam"], "room_features": "view hoàng_hôn"}, "intent": {"domain": "ask_comparison", "aspect": "quality"}}
+{"text": "premium có jacuzzi và view đẹp không ?", "slots": {"class_room": "premium", "room_features": ["jacuzzi", "view đẹp"]}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "phòng single ở 1 người giá bao_nhiêu ?", "slots": {"class_room": ["single"], "num_people": ["1"]}, "intent": {"domain": "ask_room", "aspect": "price"}}
+{"text": "hồ bơi có gì đặc_biệt ?", "slots": {"amenity_type": "hồ bơi", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "general"}}
+{"text": "phòng queen có két sắt an_toàn safe box không ?", "slots": {"class_room": ["queen"], "room_features": ["két sắt"]}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "suite dành cho loại khách nào ?", "slots": {"class_room": "suite", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "general"}}
+{"text": "chính_sách đổi ngày lưu_trú có linh_hoạt không ?", "slots": {"policy_type": ["đổi ngày"]}, "intent": {"domain": "ask_policy", "aspect": "general"}}
+{"text": "quy_định khi mất chìa_khóa ?", "slots": {"policy_type": "mất chìa"}, "intent": {"domain": "ask_policy", "aspect": "general"}}
+{"text": "hôm_nay còn phòng đôi không shop ?", "slots": {"class_room": ["đôi"], "checkin_date": "hôm_nay"}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "mùng 2 tết này khách_sạn còn nhận khách đặt 1 phòng vip không ạ ?", "slots": {"class_room": ["vip"], "num_room": "1", "num_people": null, "checkin_date": "mùng 2 tết", "checkout_date": null, "nights": null}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "xe_đạp tập có nhiều chế_độ kháng_lực không ?", "slots": {"amenity_equipment": ["xe_đạp tập"]}, "intent": {"domain": "ask_amenity", "aspect": "quality"}}
+{"text": "chốt 3 phòng vip từ 15/12", "slots": {"class_room": ["vip"], "num_room": "3", "num_people": null, "checkin_date": "15/12", "checkout_date": null, "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "bữa sáng là món âu hay á ?", "slots": {"amenity_type": ["bữa sáng"]}, "intent": {"domain": "ask_amenity", "aspect": "general"}}
+{"text": "liệt_kê giúp tôi tất_cả các tiện_nghi trong phòng tại khách_sạn", "slots": {"room_features": ["tiện_nghi trong phòng"]}, "intent": {"domain": "ask_room", "aspect": "general"}}
+{"text": "deluxe khoảng mấy mét_vuông ạ ?", "slots": {"class_room": "deluxe", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "size"}}
+{"text": "vip khác premium ra sao ?", "slots": {"class_room": ["vip", "premium"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "general"}}
+{"text": "vip và suite_điểm khác nhau ?", "slots": {"class_room": ["vip", "suite"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "general"}}
+{"text": "đồng_ý", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "có người trả_lời k ?", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "massage giá bao_nhiêu ạ ?", "slots": {"amenity_type": "massage", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "price"}}
+{"text": "qua đâu tôi có_thể nhắn_tin ?", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "contact"}}
+{"text": "bạn ở khu_vực nào của thành_phố ?", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "location"}}
+{"text": "tài_chính 500 cành thì ở được phòng nào ?", "slots": {"room_features": ["500 cành"]}, "intent": {"domain": "ask_room", "aspect": "price"}}
+{"text": "giá phòng đã bao_gồm thuế vat và phí phục_vụ chưa ?", "slots": {"room_features": ["vat", "phí phục_vụ"]}, "intent": {"domain": "ask_room", "aspect": "price"}}
+{"text": "hệ_thống ánh_sáng trong premium có tốt hơn deluxe k ?", "slots": {"class_room": ["premium", "deluxe"], "room_features": "hệ_thống ánh_sáng"}, "intent": {"domain": "ask_comparison", "aspect": "quality"}}
+{"text": "vip có sạch_sẽ không ?", "slots": {"class_room": "vip", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "quality"}}
+{"text": "bãi xe có an_toàn không ạ ?", "slots": {"amenity_type": "bãi xe", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "quality"}}
+{"text": "reserve 2 phòng suite cho 4 người 5 đêm", "slots": {"class_room": ["suite"], "num_room": "2", "num_people": "4", "checkin_date": null, "checkout_date": null, "nights": "5 đêm"}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "xem giùm mình 2 phòng deluxe từ ngày_mai có trống không nha", "slots": {"class_room": ["deluxe"], "num_room": "2", "num_people": null, "checkin_date": "mai", "checkout_date": null, "nights": null}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "standard cao hơn economy bao_nhiêu k ?", "slots": {"class_room": ["standard", "economy"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "price"}}
+{"text": "khách_sạn có cho thuê xe_máy không ?", "slots": {"amenity_type": ["thuê xe_máy"]}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "giữ chỗ cho mình", "slots": {}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "reserve phòng deluxe từ 5/1 đến 12/1 cho 4 người vs", "slots": {"class_room": ["deluxe"], "num_room": null, "num_people": "4", "checkin_date": "5/1", "checkout_date": "12/1", "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "khách_sạn có jacuzzi k ?", "slots": {"amenity_type": "jacuzzi", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "khuya muộn karaoke còn mở không ?", "slots": {"amenity_type": "karaoke", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "time"}}
+{"text": "từ_từ đã bạn ơi", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "giữ 2 phòng premium thứ 4 đến thứ 7 cho team", "slots": {"class_room": ["premium"], "num_room": "2", "num_people": null, "checkin_date": "thứ 4", "checkout_date": "thứ 7", "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "phòng vip ở đây có phải rộng không ?", "slots": {"class_room": "vip", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "size"}}
+{"text": "standard có bao_nhiêu giường ạ ?", "slots": {"class_room": "standard", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "general"}}
+{"text": "được cho hủy phòng k ?", "slots": {"policy_type": "hủy phòng"}, "intent": {"domain": "ask_policy", "aspect": "availability"}}
+{"text": "tạm biệt nhé", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "áp_lực nước vòi_sen có lớn không ?", "slots": {"room_features": ["áp_lực nước", "vòi sen"]}, "intent": {"domain": "ask_room", "aspect": "quality"}}
+{"text": "rộng không deluxe ?", "slots": {"class_room": "deluxe", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "size"}}
+{"text": "tủ quần_áo bên deluxe có lớn hơn bên standard không ?", "slots": {"class_room": ["deluxe", "standard"], "room_features": "tủ quần_áo"}, "intent": {"domain": "ask_comparison", "aspect": "size"}}
+{"text": "đường đi tới khách_sạn xa không ?", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "location"}}
+{"text": "deluxe có tiện_nghi hơn premium k ?", "slots": {"class_room": ["deluxe", "premium"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "general"}}
+{"text": "gym có đầy_đủ không ạ ?", "slots": {"amenity_type": "gym", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "quality"}}
+{"text": "suite rộng hơn vip mấy m2 ?", "slots": {"class_room": ["suite", "vip"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "size"}}
+{"text": "vip đắt hơn deluxe nhiều không ạ ?", "slots": {"class_room": ["vip", "deluxe"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "price"}}
+{"text": "suite có máy_lạnh không ?", "slots": {"class_room": "suite", "room_features": ["máy_lạnh"]}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "premium có dép đi trong phòng_không ạ ?", "slots": {"class_room": "premium", "room_features": ["dép"]}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "tư_vấn giúp mình loại phòng yên_tĩnh nhất", "slots": {"room_features": ["yên_tĩnh"]}, "intent": {"domain": "ask_room", "aspect": "general"}}
+{"text": "trả phòng lúc 3 h chiều có phí không ?", "slots": {"policy_type": "trả phòng"}, "intent": {"domain": "ask_policy", "aspect": "time"}}
+{"text": "order phòng deluxe thứ 4 nha", "slots": {"class_room": ["deluxe"], "num_room": null, "num_people": null, "checkin_date": "thứ 4", "checkout_date": null, "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "deluxe có sáng_sủa k ?", "slots": {"class_room": "deluxe", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "quality"}}
+{"text": "đồ uống tại quầy bar giá khoảng bao_nhiêu ?", "slots": {"amenity_type": ["quầy bar"]}, "intent": {"domain": "ask_amenity", "aspect": "price"}}
+{"text": "liệt_kê các tiện_nghi sức_khỏe của khách_sạn", "slots": {"amenity_type": null}, "intent": {"domain": "ask_amenity", "aspect": "general"}}
+{"text": "thanh_toán bằng tiền_mặt được k ?", "slots": {"policy_type": "thanh_toán"}, "intent": {"domain": "ask_policy", "aspect": "availability"}}
+{"text": "có nhà_hàng_không ?", "slots": {"amenity_type": "nhà_hàng", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "nhà_hàng nằm ở tầng nào ?", "slots": {"amenity_type": "nhà_hàng", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "location"}}
+{"text": "wifi thông_tin chi_tiết ?", "slots": {"amenity_type": "wifi", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "general"}}
+{"text": "khách_sạn có sạch_sẽ và nội_thất đầy_đủ không ?", "slots": {}, "intent": {"domain": "ask_amenity", "aspect": "quality"}}
+{"text": "phòng view biển có rèm cửa chắn sáng tốt không ?", "slots": {"room_features": ["view biển", "rèm cửa"]}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "giới_thiệu các phòng trong tầm giá 2 đến 3 triệu", "slots": {"room_features": ["2 đến 3 triệu"]}, "intent": {"domain": "ask_room", "aspect": "price"}}
+{"text": "phòng vip có tivi và máy_lạnh không ?", "slots": {"class_room": "vip", "room_features": ["tivi", "máy_lạnh"]}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "view phòng có đẹp không ?", "slots": {"room_features": ["view"]}, "intent": {"domain": "ask_room", "aspect": "location"}}
+{"text": "suite bên này có to không nhỉ ?", "slots": {"class_room": "suite", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "size"}}
+{"text": "có màn_hình led_kích_thước lớn k ?", "slots": {"amenity_equipment": ["màn_hình led"]}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "suite giá như vip không ?", "slots": {"class_room": ["suite", "vip"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "price"}}
+{"text": "phòng deluxe giá bao_nhiêu cho 2 người ?", "slots": {"class_room": "deluxe", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "price"}}
+{"text": "có spa k ?", "slots": {"amenity_type": "spa", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "nói về diện_tích , premium ra sao ?", "slots": {"class_room": "premium", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "size"}}
+{"text": "để tôi nghĩ", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "phòng premium có_giá ưu_đãi cho thành_viên không ?", "slots": {"class_room": ["premium"]}, "intent": {"domain": "ask_room", "aspect": "price"}}
+{"text": "có lớn không vip ạ ?", "slots": {"class_room": "vip", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "size"}}
+{"text": "điều_kiện để hủy đặt phòng miễn_phí là gì ?", "slots": {"policy_type": ["hủy đặt phòng"]}, "intent": {"domain": "ask_policy", "aspect": "general"}}
+{"text": "thực_đơn nhà_hàng có đa_dạng món chay không ?", "slots": {"amenity_type": ["nhà_hàng"]}, "intent": {"domain": "ask_amenity", "aspect": "general"}}
+{"text": "premium có phòng view đẹp tầng nào ?", "slots": {"class_room": "premium", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "location"}}
+{"text": "suite của khách_sạn diện_tích mấy mét ?", "slots": {"class_room": "suite", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "size"}}
+{"text": "tôi cần báo hủy phòng trước bao_nhiêu ngày ?", "slots": {"policy_type": ["hủy phòng"]}, "intent": {"domain": "ask_policy", "aspect": "time"}}
+{"text": "giá phòng family cho 4 người là bao_nhiêu ?", "slots": {"class_room": ["family"], "num_people": ["4"]}, "intent": {"domain": "ask_room", "aspect": "price"}}
+{"text": "karaoke có bao_nhiêu phòng ?", "slots": {"amenity_type": "karaoke", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "general"}}
+{"text": "khách_sạn có quy_định giờ giới_nghiêm ra vào ban_đêm không ?", "slots": {"policy_type": ["giờ giới_nghiêm"]}, "intent": {"domain": "ask_policy", "aspect": "time"}}
+{"text": "economy giá thấp nhất phải không ?", "slots": {"class_room": ["economy"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "price"}}
+{"text": "có chat online không khách_sạn ?", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "contact"}}
+{"text": "mấy m2 vip vậy ?", "slots": {"class_room": "vip", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "size"}}
+{"text": "không_gian có ồn_ào không vì tôi thấy gần trung_tâm ?", "slots": {"room_features": ["không_gian"]}, "intent": {"domain": "ask_room", "aspect": "quality"}}
+{"text": "tầm cuối tuần này mình định ghé , khách_sạn còn phòng nào có view biển và bồn tắm không ?", "slots": {"class_room": null, "num_room": null, "num_people": null, "checkin_date": "cuối tuần này", "checkout_date": null, "nights": null, "room_features": ["view biển", "bồn tắm"]}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "máy sấy tóc bên premium có xịn hơn bên standard k ?", "slots": {"class_room": ["premium", "standard"], "room_features": "máy sấy tóc"}, "intent": {"domain": "ask_comparison", "aspect": "quality"}}
+{"text": "book phòng có wifi mạnh để làm_việc online", "slots": {"room_features": ["wifi"]}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "còn phòng vip không bạn ?", "slots": {"class_room": ["vip"]}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "chốt 3 phòng standard từ mai đến thứ 7 nha", "slots": {"class_room": ["standard"], "num_room": "3", "num_people": null, "checkin_date": "mai", "checkout_date": "thứ 7", "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "to không premium nhỉ ?", "slots": {"class_room": "premium", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "size"}}
+{"text": "reserve 5 phòng vip từ thứ 2 cho hội_nghị 20 người", "slots": {"class_room": ["vip"], "num_room": "5", "num_people": "20", "checkin_date": "thứ 2", "checkout_date": null, "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "vip hay deluxe có máy_lạnh mạnh hơn ?", "slots": {"class_room": ["vip", "deluxe"], "room_features": "máy_lạnh"}, "intent": {"domain": "ask_comparison", "aspect": "quality"}}
+{"text": "cho mình hỏi phòng deluxe ngày 15/12 còn trống không ?", "slots": {"class_room": ["deluxe"], "num_room": null, "num_people": null, "checkin_date": "15/12", "checkout_date": null, "nights": null}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "book phòng deluxe mai", "slots": {"class_room": ["deluxe"], "num_room": null, "num_people": null, "checkin_date": "mai", "checkout_date": null, "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "bar menu như nào ?", "slots": {"amenity_type": "bar", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "general"}}
+{"text": "quy_trình nhận phòng diễn ra như_thế_nào ?", "slots": {"policy_type": ["nhận phòng"]}, "intent": {"domain": "ask_policy", "aspect": "general"}}
+{"text": "khách_sạn mường_thanh grand đà_nẵng có gần biển không ?", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "location"}}
+{"text": "hồ bơi có quầy bar k ?", "slots": {"amenity_type": "hồ bơi", "amenity_equipment": ["quầy bar"]}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "website chính_thức để đặt phòng online là gì ?", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "contact"}}
+{"text": "deluxe giá theo giờ có không ạ ?", "slots": {"class_room": "deluxe", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "price"}}
+{"text": "phòng villa có cổng ra biển trực_tiếp không ?", "slots": {"class_room": ["villa"]}, "intent": {"domain": "ask_room", "aspect": "location"}}
+{"text": "quầy bar hồ bơi phục_vụ đồ uống đến mấy giờ ?", "slots": {"amenity_type": ["bar", "hồ bơi"]}, "intent": {"domain": "ask_amenity", "aspect": "time"}}
+{"text": "khu vui_chơi trẻ_em có nhận trông trẻ không ?", "slots": {"amenity_type": ["khu vui_chơi"]}, "intent": {"domain": "ask_amenity", "aspect": "general"}}
+{"text": "book 5 phòng suite cho 10 người", "slots": {"class_room": ["suite"], "num_room": "5", "num_people": "10", "checkin_date": null, "checkout_date": null, "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "dịch_vụ trông trẻ tính phí theo giờ hay theo buổi ?", "slots": {"amenity_type": ["trông trẻ"]}, "intent": {"domain": "ask_amenity", "aspect": "price"}}
+{"text": "khu_vực gym có bao_gồm cả sauna bên trong k ?", "slots": {"amenity_type": ["gym", "sauna"]}, "intent": {"domain": "ask_amenity", "aspect": "location"}}
+{"text": "thời_tiết hôm_nay đẹp ghê", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "suite to hơn vip không ?", "slots": {"class_room": ["suite", "vip"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "size"}}
+{"text": "chốt 3 phòng suite cho team 7 người check-in mốt", "slots": {"class_room": ["suite"], "num_room": "3", "num_people": "7", "checkin_date": "mốt", "checkout_date": null, "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "lấy 3 phòng vip từ 1/1 đến 5/1", "slots": {"class_room": ["vip"], "num_room": "3", "num_people": null, "checkin_date": "1/1", "checkout_date": "5/1", "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "khu vui_chơi vị_trí ở đâu ?", "slots": {"amenity_type": ["khu vui_chơi"]}, "intent": {"domain": "ask_amenity", "aspect": "location"}}
+{"text": "nếu tôi đến nhận phòng sớm thì khách_sạn có thu phí phụ_thu không ?", "slots": {"policy_type": ["nhận phòng"]}, "intent": {"domain": "ask_policy", "aspect": "time"}}
+{"text": "ở đâu chỗ này ?", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "location"}}
+{"text": "tầng thượng là nơi đặt quầy bar đúng không ?", "slots": {"amenity_type": "quầy bar", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "location"}}
+{"text": "premium bao tiền 1 đêm ?", "slots": {"class_room": "premium", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "price"}}
+{"text": "executive phù_hợp cho doanh_nhân đi công_tác không ?", "slots": {"class_room": ["executive"], "room_features": []}, "intent": {"domain": "ask_room", "aspect": "general"}}
+{"text": "lấy 4 phòng deluxe 5 đêm cho 9 người ạ", "slots": {"class_room": ["deluxe"], "num_room": "4", "num_people": "9", "checkin_date": null, "checkout_date": null, "nights": "5 đêm"}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "tôi đi 7 người cần phòng vip", "slots": {"class_room": ["vip"], "num_room": null, "num_people": "7", "checkin_date": null, "checkout_date": null, "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "gym nằm ở tầng mấy ?", "slots": {"amenity_type": "gym", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "location"}}
+{"text": "cơ_sở vật_chất ở đây có cũ như nhà_nghỉ không ?", "slots": {"amenity_type": ["cơ_sở vật_chất"]}, "intent": {"domain": "ask_amenity", "aspect": "quality"}}
+{"text": "mất bao_lâu để lấy được đồ giặt_ủi , có trong ngày k ?", "slots": {"amenity_type": "giặt_ủi", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "time"}}
+{"text": "premium room giá ?", "slots": {"class_room": "premium", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "price"}}
+{"text": "khách_sạn có khu vui_chơi không ?", "slots": {"amenity_type": "khu vui_chơi", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "khách_sạn có công_viên k ?", "slots": {"amenity_type": "công_viên", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "suite có phòng ngủ riêng k ?", "slots": {"class_room": "suite", "room_features": ["phòng ngủ riêng"]}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "reserve 1 phòng vip 1 tuần từ 20/12", "slots": {"class_room": ["vip"], "num_room": "1", "num_people": null, "checkin_date": "20/12", "checkout_date": null, "nights": "1 tuần"}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "tính thuê 1 phòng", "slots": {"num_room": "1"}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "ngay sảnh chính có phải là quầy lễ_tân không ?", "slots": {"amenity_type": "quầy lễ_tân", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "location"}}
+{"text": "quầy lễ_tân hỗ_trợ check-in đến mấy giờ đêm ?", "slots": {"policy_type": ["check-in"]}, "intent": {"domain": "ask_policy", "aspect": "time"}}
+{"text": "karaoke có hiện_đại_k ?", "slots": {"amenity_type": "karaoke", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "quality"}}
+{"text": "chính_sách bảo_mật thông_tin k ?", "slots": {"policy_type": "bảo mật"}, "intent": {"domain": "ask_policy", "aspect": "general"}}
+{"text": "help em với", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "spa chất_lượng ra sao ?", "slots": {"amenity_type": "spa", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "quality"}}
+{"text": "vip có bồn_tắm đứng k ?", "slots": {"class_room": "vip", "room_features": ["bồn tắm đứng"]}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "check phòng", "slots": {}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "vip diện_tích lớn hơn deluxe k ?", "slots": {"class_room": ["vip", "deluxe"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "size"}}
+{"text": "tìm giúp mình phòng có ghế tình_yêu còn trống", "slots": {"room_features": ["ghế tình_yêu"]}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "giá cocktail tại sky_bar trung_bình bao_nhiêu ?", "slots": {"amenity_type": ["bar"], "amenity_equipment": ["cocktail"]}, "intent": {"domain": "ask_amenity", "aspect": "price"}}
+{"text": "standard có to hơn economy k ạ ?", "slots": {"class_room": ["standard", "economy"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "size"}}
+{"text": "premium có view biển k ?", "slots": {"class_room": "premium", "room_features": ["view biển"]}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "có phòng nào đắt nhất sang chảnh nhất không ?", "slots": {"room_features": ["đắt nhất", "sang chảnh nhất"]}, "intent": {"domain": "ask_room", "aspect": "price"}}
+{"text": "cho tôi nghĩ đã", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "nước trong hồ bơi có được thay thường_xuyên không ?", "slots": {"amenity_type": ["hồ bơi", "nước"]}, "intent": {"domain": "ask_amenity", "aspect": "quality"}}
+{"text": "vip hơn suite ở điểm nào ?", "slots": {"class_room": ["vip", "suite"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "general"}}
+{"text": "hệ_thống wifi ở đây có mạnh không ?", "slots": {"amenity_type": ["wifi"]}, "intent": {"domain": "ask_amenity", "aspect": "quality"}}
+{"text": "economy có_điều hòa k ?", "slots": {"class_room": "economy", "room_features": ["điều hòa"]}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "khách_sạn phương_huy 2 có thang_máy không ?", "slots": {"amenity_type": ["thang_máy"]}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "giữ 1 phòng vip từ 18/12 đến 25/12", "slots": {"class_room": ["vip"], "num_room": "1", "num_people": null, "checkin_date": "18/12", "checkout_date": "25/12", "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "book phòng nha ad", "slots": {}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "phòng có diện_tích vừa đủ không ?", "slots": {"room_features": ["diện_tích"]}, "intent": {"domain": "ask_room", "aspect": "size"}}
+{"text": "phòng giường đôi có thêm ghế sofa bed không ?", "slots": {"class_room": ["giường đôi"], "room_features": ["ghế sofa"]}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "lấy 4 phòng deluxe 1 tuần từ thứ 5", "slots": {"class_room": ["deluxe"], "num_room": "4", "num_people": null, "checkin_date": "thứ 5", "checkout_date": null, "nights": "1 tuần"}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "premium có tủ quần_áo lớn k ?", "slots": {"class_room": "premium", "room_features": ["tủ quần_áo lớn"]}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "cho trẻ sơ_sinh ở cùng được k ạ ?", "slots": {"policy_type": "trẻ sơ_sinh"}, "intent": {"domain": "ask_policy", "aspect": "availability"}}
+{"text": "dàn karaoke âm_thanh có hay không ?", "slots": {"amenity_equipment": ["dàn karaoke"]}, "intent": {"domain": "ask_amenity", "aspect": "quality"}}
+{"text": "wifi trong phòng premium có mạnh và ổn_định không ?", "slots": {"class_room": ["premium"], "room_features": ["wifi"]}, "intent": {"domain": "ask_room", "aspect": "quality"}}
+{"text": "suite to gấp mấy lần standard ạ ?", "slots": {"class_room": ["suite", "standard"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "size"}}
+{"text": "có khăn tắm_hồ bơi miễn_phí k bạn ?", "slots": {"amenity_type": ["hồ bơi"], "amenity_equipment": ["khăn tắm"]}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "chốt 5 phòng suite 2 đêm", "slots": {"class_room": ["suite"], "num_room": "5", "num_people": null, "checkin_date": null, "checkout_date": null, "nights": "2 đêm"}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "khung cửa_sổ ocean view có lớn hơn garden view không ?", "slots": {"class_room": ["ocean view", "garden view"], "room_features": "khung cửa_sổ"}, "intent": {"domain": "ask_comparison", "aspect": "size"}}
+{"text": "trang_thiết_bị trong phòng bungalow có tốt không ?", "slots": {"class_room": ["bungalow"]}, "intent": {"domain": "ask_room", "aspect": "quality"}}
+{"text": "book phòng", "slots": {}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "premium có bàn_chải đánh răng k ?", "slots": {"class_room": "premium", "room_features": ["bàn_chải đánh răng"]}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "giữ phòng standard từ 10/12", "slots": {"class_room": ["standard"], "num_room": null, "num_people": null, "checkin_date": "10/12", "checkout_date": null, "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "check tin nhắn chờ giúp mình với", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "tour tham_quan thành_phố giá vé bao_nhiêu ?", "slots": {"amenity_type": ["tour"]}, "intent": {"domain": "ask_amenity", "aspect": "price"}}
+{"text": "khách_sạn ở khu_vực đông_đúc nhưng trong phòng có yên_tĩnh không ?", "slots": {"room_features": ["yên_tĩnh"]}, "intent": {"domain": "ask_room", "aspect": "quality"}}
+{"text": "phòng_ốc ở đây có đạt tiêu_chuẩn không ?", "slots": {}, "intent": {"domain": "ask_room", "aspect": "quality"}}
+{"text": "tôi có_thể hủy phòng sát giờ check-in được không ?", "slots": {"policy_type": ["hủy phòng", "check-in"]}, "intent": {"domain": "ask_policy", "aspect": "availability"}}
+{"text": "sorry em", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "loại phòng nào thích_hợp để nghỉ_dưỡng dài ngày ?", "slots": {"class_room": ["loại phòng"]}, "intent": {"domain": "ask_room", "aspect": "general"}}
+{"text": "nhân_viên khách_sạn làm_việc có tốt không ?", "slots": {"amenity_type": ["nhân_viên"]}, "intent": {"domain": "ask_amenity", "aspect": "quality"}}
+{"text": "giữ 4 phòng vip 4 đêm cho 12 người", "slots": {"class_room": ["vip"], "num_room": "4", "num_people": "12", "checkin_date": null, "checkout_date": null, "nights": "4 đêm"}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "xịn sò con bò", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "suite to nhất phải không ?", "slots": {"class_room": ["suite"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "size"}}
+{"text": "phòng xông_hơi có đủ nhiệt không ?", "slots": {"amenity_type": ["phòng xông hơi"]}, "intent": {"domain": "ask_amenity", "aspect": "quality"}}
+{"text": "toilet có quạt_hút mùi không ?", "slots": {"amenity_equipment": ["quạt hút mùi"]}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "spa giá thế_nào ?", "slots": {"amenity_type": "spa", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "price"}}
+{"text": "premium có to hơn economy không ?", "slots": {"class_room": ["premium", "economy"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "size"}}
+{"text": "lớp yoga trong phòng gym bắt_đầu lúc mấy giờ ?", "slots": {"amenity_type": ["gym"], "amenity_equipment": ["lớp yoga"]}, "intent": {"domain": "ask_amenity", "aspect": "time"}}
+{"text": "hồ bơi là của khách_sạn hay phải đi bộ sang resort bên cạnh ?", "slots": {"amenity_type": ["hồ bơi"]}, "intent": {"domain": "ask_amenity", "aspect": "location"}}
+{"text": "tôi cần số điện_thoại của bộ_phận spa", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "contact"}}
+{"text": "khu vui_chơi trẻ_em mở theo ca hay thông_tầm ?", "slots": {"amenity_type": "khu vui_chơi trẻ_em", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "time"}}
+{"text": "suite có sang chảnh k ?", "slots": {"class_room": "suite", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "quality"}}
+{"text": "rèm cửa phòng nào cản sáng tốt hơn , suite hay standard ?", "slots": {"class_room": ["suite", "standard"], "room_features": "rèm cửa"}, "intent": {"domain": "ask_comparison", "aspect": "quality"}}
+{"text": "vip có cao_cấp không ?", "slots": {"class_room": "vip", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "quality"}}
+{"text": "massage có những kiểu nào k ?", "slots": {"amenity_type": "massage", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "general"}}
+{"text": "đặt 5 phòng premium cho 10 người", "slots": {"class_room": ["premium"], "num_room": "5", "num_people": "10", "checkin_date": null, "checkout_date": null, "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "tốt lắm", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "giữ 4 phòng standard thứ 6 nha", "slots": {"class_room": ["standard"], "num_room": "4", "num_people": null, "checkin_date": "thứ 6", "checkout_date": null, "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "reserve 2 phòng suite cho 8 người từ mai đến thứ 4", "slots": {"class_room": ["suite"], "num_room": "2", "num_people": "8", "checkin_date": "mai", "checkout_date": "thứ 4", "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "đặt_cọc có hoàn lại k ?", "slots": {"policy_type": "đặt cọc"}, "intent": {"domain": "ask_policy", "aspect": "availability"}}
+{"text": "phòng villa có hồ bơi riêng giá bao_nhiêu ?", "slots": {"class_room": ["villa"], "room_features": ["hồ bơi"]}, "intent": {"domain": "ask_room", "aspect": "price"}}
+{"text": "lấy 3 phòng suite ngày 25/12", "slots": {"class_room": ["suite"], "num_room": "3", "num_people": null, "checkin_date": "25/12", "checkout_date": null, "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "resort có bãi đỗ xe không và có tính phí không ?", "slots": {"amenity_type": ["bãi đỗ xe"]}, "intent": {"domain": "ask_amenity", "aspect": "price"}}
+{"text": "mình là khách quen đó nha", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "em cân_nhắc chút", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "economy có đáng để book k ạ ?", "slots": {"class_room": ["economy"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "general"}}
+{"text": "qua kênh nào tôi liên_hệ ?", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "contact"}}
+{"text": "cho em hỏi tí", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "book phòng bungalow 1 tuần bắt_đầu từ tháng sau", "slots": {"class_room": ["bungalow"], "nights": ["1 tuần"], "checkin_date": ["tháng sau"]}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "ăn sáng có từ 6 h k ?", "slots": {"amenity_type": "ăn sáng", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "time"}}
+{"text": "chốt phòng suite từ 10/12 đến 15/12", "slots": {"class_room": ["suite"], "num_room": null, "num_people": null, "checkin_date": "10/12", "checkout_date": "15/12", "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "tôi muốn đặt phòng từ thứ 6", "slots": {"class_room": [], "num_room": null, "num_people": null, "checkin_date": "thứ 6", "checkout_date": null, "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "hồ bơi có cứu_hộ k ?", "slots": {"amenity_type": "hồ bơi", "amenity_equipment": ["cứu_hộ"]}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "phải đặt_cọc không ?", "slots": {"policy_type": "đặt cọc"}, "intent": {"domain": "ask_policy", "aspect": "availability"}}
+{"text": "vị_trí khách_sạn như_thế_nào ?", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "location"}}
+{"text": "giữ 4 phòng standard cho 10 người", "slots": {"class_room": ["standard"], "num_room": "4", "num_people": "10", "checkin_date": null, "checkout_date": null, "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "giữ 1 phòng standard từ 15/12 đến 20/12", "slots": {"class_room": ["standard"], "num_room": "1", "num_people": null, "checkin_date": "15/12", "checkout_date": "20/12", "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "suite có view tốt ở tầng nào ?", "slots": {"class_room": "suite", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "location"}}
+{"text": "spa có dịch_vụ chăm_sóc da_k ?", "slots": {"amenity_type": "spa", "amenity_equipment": ["chăm_sóc da"]}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "spa có gói ưu_đãi không ?", "slots": {"amenity_type": "spa", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "price"}}
+{"text": "gym có máy chạy bộ và tạ_k ?", "slots": {"amenity_type": "gym", "amenity_equipment": ["máy chạy bộ", "tạ"]}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "có ai không ?", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "deluxe ở tầng cao không ?", "slots": {"class_room": "deluxe", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "location"}}
+{"text": "premium khách_sạn này rộng không ạ ?", "slots": {"class_room": "premium", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "size"}}
+{"text": "6 h hay 6 h30 mới bắt_đầu có bữa sáng ?", "slots": {"amenity_type": "bữa sáng", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "time"}}
+{"text": "quy_định về số tiền đặt_cọc là bao_nhiêu phần_trăm ?", "slots": {"policy_type": ["đặt cọc"]}, "intent": {"domain": "ask_policy", "aspect": "general"}}
+{"text": "gym có đóng_cửa vào giữa trưa k ?", "slots": {"amenity_type": "gym", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "time"}}
+{"text": "book 2 phòng economy cho 5 người", "slots": {"class_room": ["economy"], "num_room": "2", "num_people": "5", "checkin_date": null, "checkout_date": null, "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "chính_sách hoàn tiền ạ ?", "slots": {"policy_type": "hoàn tiền"}, "intent": {"domain": "ask_policy", "aspect": "general"}}
+{"text": "mình muốn book 2 phòng deluxe có ban công_view biển từ thứ 6 đến chủ_nhật cho gia_đình 4 người ạ", "slots": {"class_room": ["deluxe"], "num_room": "2", "num_people": "4", "checkin_date": "thứ 6", "checkout_date": "chủ_nhật", "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "vip khác suite điểm nào ?", "slots": {"class_room": ["vip", "suite"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "general"}}
+{"text": "premium có_giá phải_chăng hơn vip không ạ ?", "slots": {"class_room": ["premium", "vip"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "price"}}
+{"text": "mấy mét_vuông deluxe nhỉ ?", "slots": {"class_room": "deluxe", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "size"}}
+{"text": "lối đi trong family có thoải_mái hơn standard k ?", "slots": {"class_room": ["family", "standard"], "room_features": "lối đi"}, "intent": {"domain": "ask_comparison", "aspect": "size"}}
+{"text": "standard hay economy phù_hợp ?", "slots": {"class_room": ["standard", "economy"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "general"}}
+{"text": "thảm_yoga trong phòng gym có sạch không ?", "slots": {"amenity_type": ["phòng gym"], "amenity_equipment": ["thảm yoga"]}, "intent": {"domain": "ask_amenity", "aspect": "quality"}}
+{"text": "mũi né paradise beach resort có kiến_trúc đẹp không ?", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "general"}}
+{"text": "các căn_bungalow nằm rải_rác hay tập_trung một khu ?", "slots": {"class_room": ["bungalow"]}, "intent": {"domain": "ask_room", "aspect": "location"}}
+{"text": "hút thuốc ở ban_công được k ?", "slots": {"policy_type": "hút thuốc"}, "intent": {"domain": "ask_policy", "aspect": "availability"}}
+{"text": "thú cưng có phí phụ_thu k ạ ?", "slots": {"policy_type": "thú cưng"}, "intent": {"domain": "ask_policy", "aspect": "general"}}
+{"text": "làm ơn đặt cho mình 1 phòng presidential vào cuối tuần này cho gia_đình", "slots": {"class_room": ["presidential"], "num_room": ["1"], "checkin_date": ["cuối tuần này"], "num_people": ["gia_đình"]}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "có nhà_hàng phục_vụ ăn sáng không ?", "slots": {"amenity_type": ["nhà_hàng", "ăn sáng"]}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "phòng standard so với premium giá nào tốt hơn ?", "slots": {"class_room": ["standard", "premium"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "price"}}
+{"text": "giờ check-in tiêu_chuẩn ?", "slots": {"policy_type": "check-in"}, "intent": {"domain": "ask_policy", "aspect": "time"}}
+{"text": "cho mình đặt 1 phòng superior view thành_phố check in ngay bây_giờ", "slots": {"num_room": ["1"], "class_room": ["superior"], "room_features": ["view thành_phố"], "checkin_date": ["ngay bây_giờ"]}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "bao_nhiêu km từ trung_tâm đến khách_sạn ?", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "location"}}
+{"text": "khu_vực nào tập_trung nhiều phòng premium nhất ?", "slots": {"class_room": "premium", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "location"}}
+{"text": "cho tôi biết các phòng tổng_thống từ đà_lạt đến đà_nẵng", "slots": {"class_room": ["tổng_thống"]}, "intent": {"domain": "ask_room", "aspect": "general"}}
+{"text": "khách_sạn xếp cho tôi phòng nếu hệ_thống cách âm không tốt không ?", "slots": {"room_features": ["cách âm"]}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "tôi có_thể gọi đến số nào ?", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "contact"}}
+{"text": "sảnh nào là nơi đặt atm ?", "slots": {"amenity_type": ["atm"]}, "intent": {"domain": "ask_amenity", "aspect": "location"}}
+{"text": "có rộng không economy ?", "slots": {"class_room": "economy", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "size"}}
+{"text": "đặt 4 phòng deluxe 4 đêm", "slots": {"class_room": ["deluxe"], "num_room": "4", "num_people": null, "checkin_date": null, "checkout_date": null, "nights": "4 đêm"}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "email khách_sạn là gì ?", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "contact"}}
+{"text": "đặt chỗ", "slots": {}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "deluxe có đèn trang_trí đẹp k ạ ?", "slots": {"class_room": "deluxe", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "quality"}}
+{"text": "thời_gian nhận phòng có đúng như trên mytour không ?", "slots": {"policy_type": ["nhận phòng"]}, "intent": {"domain": "ask_policy", "aspect": "time"}}
+{"text": "đặt 1 phòng economy từ 1/1 đến 5/1", "slots": {"class_room": ["economy"], "num_room": "1", "num_people": null, "checkin_date": "1/1", "checkout_date": "5/1", "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "nhà_hàng phục_vụ lúc mấy giờ ?", "slots": {"amenity_type": "nhà_hàng", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "time"}}
+{"text": "vị_trí khách_sạn có ngay trung_tâm thuận_tiện di_chuyển không ?", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "location"}}
+{"text": "không_gian riêng_tư của bungalow so với khách_sạn thường thì sao ?", "slots": {"class_room": ["bungalow", "khách_sạn thường"], "room_features": "không_gian riêng tư"}, "intent": {"domain": "ask_comparison", "aspect": "quality"}}
+{"text": "lấy 2 phòng deluxe cho 5 người 5 đêm ạ", "slots": {"class_room": ["deluxe"], "num_room": "2", "num_people": "5", "checkin_date": null, "checkout_date": null, "nights": "5 đêm"}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "book 2 phòng suite 1 tháng cho dài_hạn", "slots": {"class_room": ["suite"], "num_room": "2", "num_people": null, "checkin_date": null, "checkout_date": null, "nights": "1 tháng"}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "bể bơi có dù che nắng không ?", "slots": {"amenity_type": ["bể bơi"], "amenity_equipment": ["dù che nắng"]}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "standard giá có bằng economy không ?", "slots": {"class_room": ["standard", "economy"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "price"}}
+{"text": "từ resort đi đến các nơi vui_chơi ở phan_thiết có xa không ?", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "location"}}
+{"text": "tôi muốn check out vào ngày 5 tháng 7 sau khi ở 3 đêm", "slots": {"checkout_date": ["ngày 5 tháng 7"], "nights": ["3 đêm"]}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "nhân_viên nhà_hàng phục_vụ có chủ_động không ?", "slots": {"amenity_type": ["nhân_viên"]}, "intent": {"domain": "ask_amenity", "aspect": "quality"}}
+{"text": "giá phòng superior một đêm là bao_nhiêu ?", "slots": {"class_room": ["superior"], "nights": ["một đêm"]}, "intent": {"domain": "ask_room", "aspect": "price"}}
+{"text": "khách_sạn có hỗ_trợ chat online không ?", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "contact"}}
+{"text": "vip hay deluxe đắt hơn ?", "slots": {"class_room": ["vip", "deluxe"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "price"}}
+{"text": "economy có diện_tích bao_nhiêu ạ ?", "slots": {"class_room": "economy", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "size"}}
+{"text": "phòng bungalow có bị ồn_ào từ bên ngoài không ?", "slots": {"class_room": ["bungalow"]}, "intent": {"domain": "ask_room", "aspect": "quality"}}
+{"text": "mình cần kiểm_tra phòng trống loại premium từ 10/1 cho 3 người ở 4 đêm", "slots": {"class_room": ["premium"], "num_room": null, "num_people": "3", "checkin_date": "10/1", "checkout_date": null, "nights": "4 đêm"}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "tôi muốn tìm giá một đêm rẻ nhất ở phòng tiêu_chuẩn", "slots": {"nights": ["một đêm"], "class_room": ["tiêu_chuẩn"]}, "intent": {"domain": "ask_room", "aspect": "price"}}
+{"text": "còn phòng đơn cho 1 người k ?", "slots": {"class_room": ["đơn"], "num_people": "1 người"}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "hủy đặt phòng ngay trong ngày check-in có được không ?", "slots": {"policy_type": ["hủy đặt", "check-in"]}, "intent": {"domain": "ask_policy", "aspect": "time"}}
+{"text": "tổng_quan về các nhà_hàng trong khách_sạn", "slots": {"amenity_type": ["nhà_hàng"]}, "intent": {"domain": "ask_amenity", "aspect": "general"}}
+{"text": "standard và economy nên chọn loại nào ?", "slots": {"class_room": ["standard", "economy"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "general"}}
+{"text": "đặt 1 phòng family có bếp cho nhà mình nhé", "slots": {"num_room": ["1"], "class_room": ["family"], "room_features": ["bếp"]}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "chờ em tí", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "chơi bi-a ở bar có mất tiền không ?", "slots": {"amenity_type": ["bar"], "amenity_equipment": ["bi-a"]}, "intent": {"domain": "ask_amenity", "aspect": "price"}}
+{"text": "phòng economy có jacuzzi k ?", "slots": {"class_room": "economy", "room_features": ["jacuzzi"]}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "suite với vip chênh_giá bao_nhiêu ?", "slots": {"class_room": ["suite", "vip"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "price"}}
+{"text": "tầng mấy mới có deluxe view biển vậy ?", "slots": {"class_room": "deluxe", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "location"}}
+{"text": "khách_sạn có phòng game không ?", "slots": {"amenity_type": "phòng game", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "giữ phòng standard 2 đêm thứ 2", "slots": {"class_room": ["standard"], "num_room": null, "num_people": null, "checkin_date": "thứ 2", "checkout_date": null, "nights": "2 đêm"}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "spa có liệu trình massage không ?", "slots": {"amenity_type": "spa"}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "suite có bao_nhiêu mét không_gian ?", "slots": {"class_room": "suite", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "size"}}
+{"text": "mình sợ độ cao lắm , hic", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "đợi chút", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "khách_sạn chấp_nhận thanh_toán qua ví_điện_tử nào ?", "slots": {"policy_type": ["thanh_toán"]}, "intent": {"domain": "ask_policy", "aspect": "general"}}
+{"text": "good night ad nha", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "suite có thoáng mát_k ?", "slots": {"class_room": "suite", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "quality"}}
+{"text": "thời_gian xử_lý yêu_cầu đổi ngày là bao_lâu ?", "slots": {"policy_type": ["đổi ngày"]}, "intent": {"domain": "ask_policy", "aspect": "time"}}
+{"text": "nhà_hàng có set lunch k ?", "slots": {"amenity_type": "nhà_hàng", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "price"}}
+{"text": "tối nay còn phòng_không ?", "slots": {"checkin_date": "tối nay"}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "hút thuốc ở ban công_phòng có bị phạt không ?", "slots": {"policy_type": ["hút thuốc"]}, "intent": {"domain": "ask_policy", "aspect": "availability"}}
+{"text": "chán ghê không đặt được phòng", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "cách tính tiền phòng như_thế_nào ?", "slots": {}, "intent": {"domain": "ask_room", "aspect": "price"}}
+{"text": "cảm_ơn em", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "khu nào dành cho phòng dorm tập_thể thế ?", "slots": {"class_room": "dorm", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "location"}}
+{"text": "khách_sạn có sân tennis hay sân golf k ?", "slots": {"amenity_type": ["sân tennis", "sân golf"]}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "lấy phòng vip từ 20/12 đến 27/12", "slots": {"class_room": ["vip"], "num_room": null, "num_people": null, "checkin_date": "20/12", "checkout_date": "27/12", "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "dịch_vụ giặt_ủi có đảm_bảo không bị hỏng đồ không ?", "slots": {"amenity_type": ["dịch_vụ giặt_ủi"]}, "intent": {"domain": "ask_amenity", "aspect": "quality"}}
+{"text": "phòng hội_nghị có trang_bị micro không dây k ?", "slots": {"amenity_type": ["phòng hội_nghị"], "amenity_equipment": ["micro không dây"]}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "có cho trẻ_em không ?", "slots": {"policy_type": "trẻ_em"}, "intent": {"domain": "ask_policy", "aspect": "availability"}}
+{"text": "bao xa từ đây tới khách_sạn ?", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "location"}}
+{"text": "khoảng_cách giữa 2 giường ở twin có rộng hơn triple k ?", "slots": {"class_room": ["twin", "triple"], "room_features": "giường"}, "intent": {"domain": "ask_comparison", "aspect": "size"}}
+{"text": "ghế sofa phòng nào êm hơn , deluxe hay vip ?", "slots": {"class_room": ["deluxe", "vip"], "room_features": "ghế sofa"}, "intent": {"domain": "ask_comparison", "aspect": "quality"}}
+{"text": "dịch_vụ thuê xe_máy_tính thời_gian từ lúc_nào ?", "slots": {"amenity_type": ["thuê xe"]}, "intent": {"domain": "ask_amenity", "aspect": "time"}}
+{"text": "hồ bơi có bể sục_k ?", "slots": {"amenity_type": "hồ bơi", "amenity_equipment": ["bể sục"]}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "bar có giá rẻ giờ nào không ?", "slots": {"amenity_type": "bar", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "price"}}
+{"text": "phòng đặc_biệt premium bố_trí nội_thất thế_nào ?", "slots": {"class_room": ["premium"], "room_features": ["nội_thất"]}, "intent": {"domain": "ask_room", "aspect": "general"}}
+{"text": "happy day 1 guesthouse có toilet cũ và ẩm_mốc không ?", "slots": {"room_features": ["toilet"]}, "intent": {"domain": "ask_room", "aspect": "quality"}}
+{"text": "phòng có bị hôi , dơ hay ẩm_thấp không ?", "slots": {}, "intent": {"domain": "ask_room", "aspect": "quality"}}
+{"text": "phòng có máy nước nóng không ?", "slots": {"amenity_equipment": ["máy nước nóng"]}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "hồ bơi nằm ở sân_thượng không ?", "slots": {"amenity_type": "hồ bơi", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "location"}}
+{"text": "vip và deluxe giá chênh nhau mấy ?", "slots": {"class_room": ["vip", "deluxe"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "price"}}
+{"text": "quy_định số_lượng người tối_đa trong 1 phòng deluxe là bao_nhiêu ?", "slots": {"class_room": ["deluxe"], "policy_type": ["số_lượng người"]}, "intent": {"domain": "ask_policy", "aspect": "general"}}
+{"text": "hạng phòng executive nằm ở tầng riêng_biệt phải không ?", "slots": {"class_room": ["executive"]}, "intent": {"domain": "ask_room", "aspect": "location"}}
+{"text": "vip so premium nên chọn gì ạ ?", "slots": {"class_room": ["vip", "premium"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "general"}}
+{"text": "có cách nào liên_hệ nhanh nhất với quản_lý không ?", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "contact"}}
+{"text": "khu vui_chơi trẻ_em mở_cửa cả ngày hay theo ca ?", "slots": {"amenity_type": ["khu vui_chơi"]}, "intent": {"domain": "ask_amenity", "aspect": "time"}}
+{"text": "có phòng tập gym ở trong khách_sạn k ?", "slots": {"amenity_type": ["phòng tập gym"]}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "đặt 2 phòng economy 5 đêm", "slots": {"class_room": ["economy"], "num_room": "2", "num_people": null, "checkin_date": null, "checkout_date": null, "nights": "5 đêm"}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "vào phòng trước 2 h có được k ạ ?", "slots": {"policy_type": "vào phòng"}, "intent": {"domain": "ask_policy", "aspect": "time"}}
+{"text": "suite rẻ hơn premium k ?", "slots": {"class_room": ["suite", "premium"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "price"}}
+{"text": "alo alo nghe rõ không ạ", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "deluxe diện_tích có lớn không ?", "slots": {"class_room": "deluxe", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "size"}}
+{"text": "suite có view biển k ?", "slots": {"class_room": "suite", "room_features": ["view biển"]}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "gym có tạ không ạ ?", "slots": {"amenity_type": "gym", "amenity_equipment": ["tạ"]}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "bungalow view biển còn chỗ không ?", "slots": {"class_room": ["bungalow"], "room_features": ["view biển"]}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "cho mình 1 phòng family view biển ngày 1/5 ở 3 đêm", "slots": {"num_room": ["1"], "class_room": ["family"], "room_features": ["view biển"], "checkin_date": ["1/5"], "nights": ["3 đêm"]}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "economy có nệm êm không ?", "slots": {"class_room": "economy", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "quality"}}
+{"text": "bungalow nhà gỗ thiết_kế ra sao ?", "slots": {"class_room": ["bungalow"], "room_features": []}, "intent": {"domain": "ask_room", "aspect": "general"}}
+{"text": "đặt 3 phòng vip cho nhóm 9 người", "slots": {"class_room": ["vip"], "num_room": "3", "num_people": "9", "checkin_date": null, "checkout_date": null, "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "thú cưng có cần giấy_tờ k ạ ?", "slots": {"policy_type": "thú cưng"}, "intent": {"domain": "ask_policy", "aspect": "availability"}}
+{"text": "khách_sạn có quy_định về hủy phòng_không", "slots": {"policy_type": ["hủy phòng"]}, "intent": {"domain": "ask_policy", "aspect": "general"}}
+{"text": "ăn sáng phục_vụ từ mấy giờ đến mấy giờ ?", "slots": {"amenity_type": ["ăn sáng"]}, "intent": {"domain": "ask_amenity", "aspect": "general"}}
+{"text": "khăn tắm hồ bơi có mềm và thơm không ?", "slots": {"amenity_equipment": ["khăn tắm hồ bơi"]}, "intent": {"domain": "ask_amenity", "aspect": "quality"}}
+{"text": "book 3 phòng standard 1 tuần", "slots": {"class_room": ["standard"], "num_room": "3", "num_people": null, "checkin_date": null, "checkout_date": null, "nights": "1 tuần"}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "tôi cần 1 phòng", "slots": {"num_room": "1"}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "gửi mình menu giá phòng tham_khảo với", "slots": {}, "intent": {"domain": "ask_room", "aspect": "price"}}
+{"text": "phòng premium có đắt hong ?", "slots": {"class_room": "premium", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "price"}}
+{"text": "còn phòng 2 giường đơn không ạ ?", "slots": {"room_features": ["2 giường đơn"]}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "mình cần tìm phòng bình_dân giá rẻ", "slots": {"room_features": ["bình_dân", "giá rẻ"]}, "intent": {"domain": "ask_room", "aspect": "price"}}
+{"text": "quy_định trang_phục khi xuống hồ bơi thế_nào ?", "slots": {"amenity_type": ["hồ bơi"]}, "intent": {"domain": "ask_amenity", "aspect": "general"}}
+{"text": "nhà_hàng có phục_vụ tốt k ạ ?", "slots": {"amenity_type": "nhà_hàng", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "quality"}}
+{"text": "giữ 5 phòng vip từ 20/12 đến 30/12 cho đoàn", "slots": {"class_room": ["vip"], "num_room": "5", "num_people": null, "checkin_date": "20/12", "checkout_date": "30/12", "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "giữ 2 phòng suite từ 20/12 đến 25/12", "slots": {"class_room": ["suite"], "num_room": "2", "num_people": null, "checkin_date": "20/12", "checkout_date": "25/12", "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "quy_định đặt_cọc như nào ?", "slots": {"policy_type": "đặt cọc"}, "intent": {"domain": "ask_policy", "aspect": "general"}}
+{"text": "deluxe được trang_bị bồn_tắm nằm k ạ ?", "slots": {"class_room": "deluxe", "room_features": ["bồn tắm nằm"]}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "bạn hiểu ý mình không", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "bàn bi-a ở khu giải_trí là loại nào ?", "slots": {"amenity_type": ["khu giải_trí"], "amenity_equipment": ["bàn bi-a"]}, "intent": {"domain": "ask_amenity", "aspect": "general"}}
+{"text": "lấy 4 phòng deluxe từ 2/1 đến 9/1_nha", "slots": {"class_room": ["deluxe"], "num_room": "4", "num_people": null, "checkin_date": "2/1", "checkout_date": "9/1", "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "vip xứng_đáng với giá k ?", "slots": {"class_room": ["vip"], "room_features": null}, "intent": {"domain": "ask_comparison", "aspect": "general"}}
+{"text": "suite có dành cho honeymoon k ?", "slots": {"class_room": "suite", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "general"}}
+{"text": "economy ở khu nào ?", "slots": {"class_room": "economy", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "location"}}
+{"text": "hạng phòng nào có view đẹp nhất ?", "slots": {"class_room": [], "room_features": ["view"]}, "intent": {"domain": "ask_room", "aspect": "general"}}
+{"text": "vị_trí này có ồn_ào vì gần đường lớn không ?", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "location"}}
+{"text": "thanh_toán khi check-in được k ?", "slots": {"policy_type": "thanh_toán"}, "intent": {"domain": "ask_policy", "aspect": "availability"}}
+{"text": "deluxe với premium cái nào có tivi lớn hơn ?", "slots": {"class_room": ["deluxe", "premium"], "room_features": "tivi"}, "intent": {"domain": "ask_comparison", "aspect": "general"}}
+{"text": "cứu mình với", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "hồ bơi đóng_cửa lúc mấy giờ tối ?", "slots": {"amenity_type": ["hồ bơi"]}, "intent": {"domain": "ask_amenity", "aspect": "time"}}
+{"text": "phòng_ốc ở mũi né paradise beach resort có tốt không ?", "slots": {"class_room": ["paradise beach resort"]}, "intent": {"domain": "ask_room", "aspect": "quality"}}
+{"text": "hủy phòng có hoàn tiền k ạ ?", "slots": {"policy_type": "hủy phòng"}, "intent": {"domain": "ask_policy", "aspect": "availability"}}
+{"text": "cho tôi hỏi", "slots": {}, "intent": {"domain": "chitchat", "aspect": "none"}}
+{"text": "giờ check-out thường lúc mấy ?", "slots": {"policy_type": "check-out"}, "intent": {"domain": "ask_policy", "aspect": "time"}}
+{"text": "bữa sáng có ít món ăn quá không ?", "slots": {"amenity_type": ["bữa sáng"]}, "intent": {"domain": "ask_amenity", "aspect": "quality"}}
+{"text": "cho hỏi có dịch_vụ giặt_ủi lấy liền k ?", "slots": {"amenity_type": ["dịch_vụ giặt_ủi"]}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
+{"text": "gym có giờ đóng_cửa như nào ?", "slots": {"amenity_type": "gym", "amenity_equipment": []}, "intent": {"domain": "ask_amenity", "aspect": "time"}}
+{"text": "check giúp mình xem 15/12 có còn phòng standard nào trống không ?", "slots": {"class_room": ["standard"], "num_room": null, "num_people": null, "checkin_date": "15/12", "checkout_date": null, "nights": null}, "intent": {"domain": "ask_room", "aspect": "availability"}}
+{"text": "phòng vip có hiện_đại_k ?", "slots": {"class_room": "vip", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "quality"}}
+{"text": "đặt_cọc qua chuyển_khoản được không ạ ?", "slots": {"policy_type": "đặt cọc"}, "intent": {"domain": "ask_policy", "aspect": "availability"}}
+{"text": "bên mình có phòng deluxe rộng không ạ ?", "slots": {"class_room": "deluxe", "room_features": []}, "intent": {"domain": "ask_room", "aspect": "size"}}
+{"text": "đặt phòng premium thứ 7 đến chủ_nhật", "slots": {"class_room": ["premium"], "num_room": null, "num_people": null, "checkin_date": "thứ 7", "checkout_date": "chủ_nhật", "nights": null}, "intent": {"domain": "book_room", "aspect": "none"}}
+{"text": "vị_trí khách_sạn có thuận_tiện không ?", "slots": {}, "intent": {"domain": "ask_hotel", "aspect": "location"}}
+{"text": "gym có huấn_luyện_viên không ?", "slots": {"amenity_type": "gym", "amenity_equipment": ["huấn_luyện_viên"]}, "intent": {"domain": "ask_amenity", "aspect": "availability"}}
